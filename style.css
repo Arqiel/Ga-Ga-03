@@ -1,0 +1,16 @@
+/* ===== ლოკალური ფონტი (პირველი მეთოდი) ===== */
+@font-face {
+  font-family: "gaga";
+  src: url("./font/bpg-lia-e881b05b.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ===== საბაზისო ===== */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
