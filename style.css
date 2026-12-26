@@ -199,3 +199,114 @@ img {
 .load-more a:hover {
   color: #999999;
 }
+
+
+/* =========================
+   8. Footer
+========================= */
+.site-footer {
+  background-color: #292929;
+  color: #ffffff;
+  padding: 35px 0;
+  margin-top: 50px;
+}
+
+.footer-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.footer-logo {
+  color: #ffffff;
+}
+
+.footer-info h2 {
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.footer-info p {
+  font-size: 11px;
+  color: #cccccc;
+}
+
+.social-links {
+  display: flex;
+  gap: 12px;
+}
+
+.social-links a {
+  width: 27px;
+  height: 27px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  color: #292929;
+  border-radius: 50%;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* =========================
+   9. Responsive Design
+========================= */
+@media (max-width: 768px) {
+  .container {
+    width: 90%;
+  }
+
+  .header-content {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .main-navigation {
+    order: 3;
+    width: 100%;
+  }
+
+  .main-navigation ul {
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .hero {
+    margin-bottom: 40px;
+  }
+
+  .hero-image {
+    height: 250px;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .footer-content {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-image {
+    height: 190px;
+  }
+
+  .section-title {
+    font-size: 20px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
